@@ -2,6 +2,10 @@
 Final-year Computer Science @ University of Exeter | Available August 2026
 Singapore Relocation | Employment Pass Eligible
 
+Passionate about building data-driven systems for large-scale platforms. Experienced in designing data pipelines, applying machine learning models, and translating business problems into actionable data solutions. Interested in e-commerce intelligence, large-scale data mining, and applied ML systems.
+
+
+
 **Currently:**
 -  Researching LLM robustness in essay scoring (GPT-4o-mini, Phi-3-Mini)
 -  Building production ML systems with quantified impact
